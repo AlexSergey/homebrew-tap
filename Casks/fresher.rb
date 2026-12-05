@@ -1,6 +1,6 @@
 cask "fresher" do
-  version "0.2.0"
-  sha256 "d15117b5387e7573bb91d7e612748887e287c80d525a3ad5805a9432ba2923e9"
+  version "0.3.0"
+  sha256 "8007136df81cf13a6ad1ada0a0694cc210e4459fa05b739521f9aa3b7114e575"
 
   url "https://github.com/AlexSergey/fresher/releases/download/v#{version}/Fresher_#{version}_universal.dmg",
       verified: "github.com/AlexSergey/fresher/"
